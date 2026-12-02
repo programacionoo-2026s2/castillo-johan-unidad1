@@ -1,0 +1,1 @@
+Aprendí a utilizar switch para seleccionar operaciones matemáticas, validar argumentos con os.Args, convertir cadenas a números usando strconv.ParseFloat y manejar errores mediante stderr y códigos de salida.
